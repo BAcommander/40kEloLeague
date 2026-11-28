@@ -1077,6 +1077,21 @@
           "faction": "Ultramarines",
           "disposition": "Take and Hold",
           "seq": 74
+        },
+        {
+          "id": "t-mx0t719o-kooil",
+          "date": "2026-11-28",
+          "tournament": "The Kelpie Cup #10",
+          "player": "p-colin",
+          "rounds": 3,
+          "wins": 2,
+          "draws": 0,
+          "losses": 1,
+          "vp": 267,
+          "sos": 0.81,
+          "faction": "Death Guard",
+          "disposition": "Priority Assets",
+          "seq": 75
         }
       ],
       "guestGames": [
