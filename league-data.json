@@ -1092,6 +1092,21 @@
           "faction": "Death Guard",
           "disposition": "Priority Assets",
           "seq": 75
+        },
+        {
+          "id": "t-mx0t7w5t-dk5h6",
+          "date": "2026-11-28",
+          "tournament": "The Kelpie Cup #10",
+          "player": "p-andrew",
+          "rounds": 3,
+          "wins": 2,
+          "draws": 0,
+          "losses": 1,
+          "vp": 258,
+          "sos": 0.81,
+          "faction": "World Eaters",
+          "disposition": "Purge the Foe",
+          "seq": 76
         }
       ],
       "guestGames": [
