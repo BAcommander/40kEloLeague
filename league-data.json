@@ -1062,6 +1062,21 @@
           "faction": "Death Guard",
           "disposition": "Purge the Foe",
           "seq": 72
+        },
+        {
+          "id": "t-mx0t5b19-96t3d",
+          "date": "2026-11-28",
+          "tournament": "The Kelpie Cup #10",
+          "player": "p-gav",
+          "rounds": 3,
+          "wins": 3,
+          "draws": 0,
+          "losses": 0,
+          "vp": 283,
+          "sos": 0.76,
+          "faction": "Ultramarines",
+          "disposition": "Take and Hold",
+          "seq": 74
         }
       ],
       "guestGames": [
