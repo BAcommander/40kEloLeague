@@ -834,6 +834,21 @@
           "disposition2": "Purge the Foe",
           "enteredBy": "John",
           "seq": 73
+        },
+        {
+          "id": "m-mx7c2dp8-soj2k",
+          "date": "2026-12-03",
+          "p1": "p-john",
+          "p2": "p-miles",
+          "result": "Win",
+          "bp1": 93,
+          "bp2": 61,
+          "faction1": "Blood Angels",
+          "faction2": "Adeptus Custodes",
+          "disposition1": "Purge the Foe",
+          "disposition2": "Purge the Foe",
+          "enteredBy": "John",
+          "seq": 77
         }
       ],
       "tournamentEntries": [
